@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intel Sustainability Journey</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#timeline" class="skip-link">Skip to main content</a> 
+    
+    <header class="site-header">
+        <div class="header-container">
+            <img src="images/intel-logo.png" alt="Intel Logo" class="logo">
+            <nav class="main-nav">
+                <a href="#">Home</a>
+                <a href="#timeline">Timeline</a>
+                <a href="#">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Intel's Path to a Sustainable Future</h1>
+            <p>For decades, Intel has been at the forefront of innovation, not just in technology, but in building a more sustainable world. This interactive timeline highlights key milestones in our journey.</p>
+        </section>
+
+        <section id="timeline" class="timeline">
+    
+    <article class="milestone">
+        <img src="images/90s-efficiency.jpg" alt="A close-up view of a green computer circuit board from the 1990s, showcasing the intricate pathways and early microchips.">
+        <div class="milestone-content">
+            <h3>1990s: Early Efficiency Efforts</h3>
+            <p>Initial steps towards reducing energy consumption in our manufacturing processes.</p>
+            <div class="full-description">
+                <p>Intel began implementing energy-efficient practices in its fabrication plants, focusing on optimizing equipment and reducing power usage during production, laying the groundwork for future ambitious goals. This included upgrading lighting systems, improving HVAC efficiency, and implementing waste reduction programs.</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="milestone">
+        <img src="images/soil-moisture-sensor.jpg" alt="A modern soil moisture sensor placed in rich, dark soil, representing precision water management and conservation technology.">
+        <div class="milestone-content">
+            <h3>2005: Water Conservation Initiatives</h3>
+            <p>Launched major projects to reduce water usage and increase recycling in water-scarce regions.</p>
+            <div class="full-description">
+                <p>Intel invested in advanced water recycling and restoration technologies, aiming to return 100% of its water use to local communities and watersheds. The company implemented closed-loop water systems, installed efficient fixtures, and developed innovative water reclamation processes, achieving a net-positive water impact in several areas and saving billions of gallons annually.</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="milestone">
+        <img src="images/solar-farm-aerial.jpg" alt="An aerial view of a large-scale solar panel farm, with rows of blue panels arranged in neat lines, harnessing energy from the sun.">
+        <div class="milestone-content">
+            <h3>2010: First Major Renewable Energy Purchase</h3>
+            <p>Intel signed its first large-scale agreement to power its facilities with renewable solar energy.</p>
+            <div class="full-description">
+                <p>This landmark deal involved securing a significant portion of power from solar installations, a major step in diversifying its renewable portfolio and committing to clean energy for its manufacturing operations. The agreement covered multiple facilities and represented one of the largest corporate renewable energy purchases at the time, significantly reducing Intel's carbon footprint.</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="milestone">
+        <img src="images/team-collaboration.jpg" alt="A diverse team of multi-ethnic professionals collaborating around a tablet, symbolizing ethical sourcing and global supply chain transparency.">
+        <div class="milestone-content">
+            <h3>2015: Commitment to Conflict-Free Minerals</h3>
+            <p>Publicly verified that its microprocessors were made with conflict-free minerals from the Democratic Republic of Congo.</p>
+            <div class="full-description">
+                <p>Intel implemented a rigorous third-party audit system for its smelters and refiners to ensure that the tantalum, tin, tungsten, and gold (3TG) in its products did not finance conflict in the DRC region. The company achieved 100% conflict-free certification across its microprocessor product lines, promoting ethical sourcing throughout the electronics industry and setting a new standard for supply chain responsibility.</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="milestone">
+        <img src="images/solar-panels-2020.jpg" alt="Rows of modern solar panels installed on a field, representing Intel's commitment to powering its operations with 100% renewable energy sources.">
+        <div class="mileline-content">
+            <h3>2020: Net-Positive Water & 100% Renewable Energy</h3>
+            <p>Announced ambitious goals to achieve net-positive water use and 100% renewable energy for its global operations.</p>
+            <div class="full-description">
+                <p>Building on previous efforts, Intel committed to a comprehensive resource restoration strategy, aiming to give back more water to communities than it consumed and power its factories entirely with solar, wind, and other renewable sources. The company invested in additional solar and wind farms, implemented advanced water reclamation technology, and launched community water restoration projects in water-stressed regions.</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="milestone">
+        <img src="images/ai-optimization.jpg" alt="A futuristic visualization of AI-driven optimization, showing glowing data streams and neural networks overlaying an industrial setting, representing machine learning for carbon reduction.">
+        <div class="milestone-content">
+            <h3>2023: Advanced Carbon Reduction & Circular Economy</h3>
+            <p>Set new targets for achieving net-zero greenhouse gas emissions through AI-driven optimization and circular principles.</p>
+            <div class="full-description">
+                <p>Intel launched initiatives to leverage AI and big data analytics to enhance energy efficiency, automate processes, and improve operations across its value chain. This includes designing products for longer lifecycles, increasing the use of recycled materials, reducing upstream and downstream emissions, and embracing a full circular economy model. The company committed to achieving net-zero greenhouse gas emissions by 2040 and increasing product energy efficiency by 10x by 2030.</p>
+            </div>
+        </div>
+    </article>
+
+</section>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 Intel Corporation. All rights reserved.</p> 
+    </footer>
+
+    <script>
+        
+        document.querySelector('footer p').innerHTML = document.querySelector('footer p').innerHTML.replace('2024', new Date().getFullYear());
+    </script>
+    <script>
+    
+    document.addEventListener('DOMContentLoaded', function() {
+        const timelineLink = document.querySelector('a[href="#timeline"]');
+        const timelineSection = document.getElementById('timeline');
+        
+        if (timelineLink && timelineSection) {
+            timelineLink.addEventListener('click', function(e) {
+                e.preventDefault(); 
+                
+                
+                const headerHeight = document.querySelector('.site-header').offsetHeight;
+                const targetPosition = timelineSection.offsetTop - headerHeight;
+                
+                
+                window.scrollTo({
+                    top: targetPosition,
+                    behavior: 'smooth'
+                });
+            });
+        }
+    });
+</script>
+<script>
+    // Debug: Check if elements exist
+    console.log("Page loaded. Looking for timeline elements...");
+    
+    const timelineLink = document.querySelector('a[href="#timeline"]');
+    const timelineSection = document.getElementById('timeline');
+    
+    console.log("Timeline link found:", timelineLink);
+    console.log("Timeline section found:", timelineSection);
+
+    // Fix for Timeline navigation
+    if (timelineLink && timelineSection) {
+        timelineLink.addEventListener('click', function(e) {
+            e.preventDefault(); // Stop default jump behavior
+            console.log("Timeline link clicked!");
+            
+            // Calculate position (top of section minus header height)
+            const header = document.querySelector('.site-header');
+            const headerHeight = header ? header.offsetHeight : 0;
+            const targetPosition = timelineSection.offsetTop - headerHeight;
+            
+            console.log("Scrolling to position:", targetPosition);
+            
+            // Smooth scroll to calculated position
+            window.scrollTo({
+                top: targetPosition,
+                behavior: 'smooth'
+            });
+        });
+    } else {
+        console.error("Could not find timeline elements!");
+    }
+    
+</script>
+<script>
+    // Simple, guaranteed fix for timeline navigation
+    console.log("JavaScript is loading...");
+    
+    function scrollToTimeline(e) {
+        console.log("Timeline link clicked!");
+        e.preventDefault();
+        
+        const timelineSection = document.getElementById('timeline');
+        if (timelineSection) {
+            const headerHeight = document.querySelector('.site-header').offsetHeight;
+            const targetPosition = timelineSection.offsetTop - headerHeight;
+            
+            window.scrollTo({
+                top: targetPosition,
+                behavior: 'smooth'
+            });
+        }
+    }
+
+    // Wait for page to fully load, then attach the event listener
+    document.addEventListener('DOMContentLoaded', function() {
+        console.log("DOM fully loaded");
+        const timelineLink = document.querySelector('a[href="#timeline"]');
+        
+        if (timelineLink) {
+            console.log("Found timeline link, adding click event");
+            timelineLink.addEventListener('click', scrollToTimeline);
+        } else {
+            console.error("Could not find timeline link!");
+        }
+    });
+</script>
+</body>
+</html>
